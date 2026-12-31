@@ -1,0 +1,66 @@
+{
+  "name": "dsh-patent-disclosure-skill",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness skill plugin for Chinese patent disclosures, patent search and reading, layout planning, application documents, and office-action assistance.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "patent",
+    "patent-disclosure",
+    "patent-search",
+    "intellectual-property",
+    "china"
+  ],
+  "license": "MIT",
+  "author": "cq19284",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "vendor/patent-disclosure-skill",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "MAINTAINING.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE.md",
+    "UPSTREAM.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test",
+    "sync:upstream": "node scripts/sync-upstream.mjs",
+    "check": "npm test && npm pack --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cq19284/dsh-patent-disclosure-skill.git"
+  },
+  "homepage": "https://github.com/cq19284/dsh-patent-disclosure-skill#readme",
+  "bugs": {
+    "url": "https://github.com/cq19284/dsh-patent-disclosure-skill/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

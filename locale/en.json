@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Patent disclosure skill",
+    "description": "Registers the patent-disclosure-skill in DSH for drafting Chinese invention, utility-model and design disclosures, planning 1+N layouts, preparing application documents, searching and reading patents, and assisting with office-action responses. Ask in chat to use it; Python, a local browser and optional packages are needed for some document, drawing and search scripts. Outputs are drafts, not legal advice.",
+    "detail": "docs/DETAIL.md"
+  }
+}

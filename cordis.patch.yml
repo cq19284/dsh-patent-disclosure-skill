@@ -1,0 +1,8 @@
+# dsh-patent-disclosure-skill bundle patch
+#
+# Installs one host plugin row with no dependencies. On apply() the plugin
+# registers a skill provider on ctx.skills, exposing the vendored upstream
+# patent-disclosure-skill to the agent catalog.
+- insert:
+    - id: dsh-patent-disclosure-skill
+      name: dsh-patent-disclosure-skill
